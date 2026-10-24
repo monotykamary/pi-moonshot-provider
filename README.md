@@ -83,6 +83,8 @@ Get your API key at [platform.kimi.ai/console/api-keys](https://platform.kimi.ai
 | Kimi K2.7 Code | 262K | ✅ | ✅ | $0.95 | $4.00 | $0.19 |
 | Kimi K2.7 Code HighSpeed | 262K | ✅ | ✅ | $1.90 | $8.00 | $0.38 |
 | Kimi K3 | 1.0M | ✅ | ✅ | $3.00 | $15.00 | $0.30 |
+| Kimi K3.1 Pro | 1.0M | ✅ | ✅ | — | — | — |
+| Kimi K3.1 Pro Highspeed | 1.0M | ✅ | ✅ | — | — | — |
 
 *Costs are per million tokens. Prices subject to change — check [platform.moonshot.ai](https://platform.moonshot.ai/docs/pricing/chat) for current pricing.*
 
